@@ -2,8 +2,12 @@
 
 h1 {
     color: goldenrod;
-    font-size: 38px;
-    margin: 4px 0;
+    font-size: 34px;
+    margin: 0;
+}
+
+#count {
+    margin: 4px 0 6px;
 }
 
 body {
@@ -11,9 +15,11 @@ body {
     color: #4ade80;
     text-align: center;
     font-family: 'Mountains of Christmas', serif;
-    padding: 16px;
-    min-height: 100vh;
-    font-size: 21px;
+    margin: 0;
+    padding: 12px;
+    height: 100vh;
+    overflow: hidden;
+    font-size: 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -27,14 +33,14 @@ body {
 #tree {
     position: relative;
     width: fit-content;
-    margin: 12px auto;
+    margin: 6px auto;
 }
 
 #treeImage {
     display: block;
-    width: 370px;
+    width: auto;
+    height: 55vh;
     max-width: 85vw;
-    height: auto;
 }
 
 #tree.placing {
