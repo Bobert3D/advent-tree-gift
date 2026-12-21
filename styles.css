@@ -1,0 +1,76 @@
+@import url('https://googleapis.com');
+
+h1 {
+    color: white;
+    font-size: 30px;
+}
+
+body {
+    background-color: #0d1b2e;
+    color: green;
+    stop-color: red;
+    text-align: center;
+    font-family: 'Mountains of Christmas';
+    padding: 16px;
+    min-height: 100vh;
+    font-size: min(18px);
+}
+
+.image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+}
+
+.mountains-of-christmas-regular {
+  font-family: "Mountains of Christmas", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.mountains-of-christmas-bold {
+  font-family: "Mountains of Christmas", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#candy {
+  position: relative;
+  width: fit-content;
+  margin: 16px auto;
+}
+
+#candymage {
+  display: block;
+  width: 300px;
+  max-width: 80vw;
+  height: auto;
+}
+
+#candy.placing {
+  outline: 3px dashed gold;
+}
+
+.outline {
+  background: transparent;
+  color:  inherit;
+}
+
+.gift {
+  position: absolute;
+  width: 10%;
+  transform: translate(-50%, -50%);
+}
+
+.gift:hover {
+  transform: translate(-50%, -50%) scale(1.2);
+}
+
+#candy.placing .gift {
+  pointer-events: none;
+}
